@@ -22,7 +22,7 @@ class XtdGearModels {
                 values[] = {
                     "Arch", "Avalanche", "Beige", "Ben", "Blackrose",
                     "Blatt", "Blowfish", "Bopit", "Butcher", "Chet",
-                    "Chetiah", "Cougar", "Creed", "Dubs", "Fish", "Frost",
+                    "Chetiah", "Cougar", "Creed", "Destroyer", "Dubs", "Fish", "Frost",
                     "Gambit", "Hazmat", "HazmatC", "Header", "Hellwolf", "Hevy", "Hood",
                     "Karma", "Kick", "Longshot", "Maia", "Mace", "Maple",
                     "Maxson", "Merlin", "Moldy", "Nix", "Noble",

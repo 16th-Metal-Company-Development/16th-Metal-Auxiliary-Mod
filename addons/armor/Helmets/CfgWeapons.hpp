@@ -863,6 +863,15 @@ class MET_Helmet_Trooper_Creed : MET_Helmet_Trooper_Base
 		"z\MET\addons\Armor_Rewrite\Helmets\Textures\Custom\MET_Creed_Helmet_CO.paa"
 	};
 };
+class MET_Helmet_Trooper_Destroyer : MET_Helmet_Trooper_Base
+{
+	scope = 2;
+	displayName = "[16th] Destroyer's Helmet";
+	hiddenSelectionsTextures[] =
+	{
+		"z\MET\addons\Armor_Rewrite\Helmets\Textures\Custom\MET_Destroyer_Helmet_CO.paa"
+	};
+};
 class MET_Helmet_Trooper_Dubs : MET_Helmet_Trooper_Base
 {
 	scope = 2;

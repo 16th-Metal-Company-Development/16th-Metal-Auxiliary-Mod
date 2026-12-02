@@ -140,6 +140,7 @@ class CfgPatches
 			"MET_Helmet_Trooper_Chetiah",
 			"MET_Helmet_Trooper_Cougar",
 			"MET_Helmet_Trooper_Creed",
+			"MET_Helmet_Trooper_Destroyer", 
 			"MET_Helmet_Trooper_Dubs",
 			"MET_Helmet_Trooper_Fish",
 			"MET_Helmet_Trooper_Frost",

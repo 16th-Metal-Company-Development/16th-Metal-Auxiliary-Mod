@@ -25,6 +25,7 @@ class XtdGearInfos {
         class MET_Helmet_Trooper_Chetiah     { model = "MET_Custom_Helmet"; camo = "Chetiah"; };
         class MET_Helmet_Trooper_Cougar      { model = "MET_Custom_Helmet"; camo = "Cougar"; };
         class MET_Helmet_Trooper_Creed       { model = "MET_Custom_Helmet"; camo = "Creed"; };
+        class MET_Helmet_Trooper_Destroyer   { model = "MET_Custom_Helmet"; camo = "Destroyer"; };
         class MET_Helmet_Trooper_Dubs        { model = "MET_Custom_Helmet"; camo = "Dubs"; };
         class MET_Helmet_Trooper_Fish        { model = "MET_Custom_Helmet"; camo = "Fish"; };
         class MET_Helmet_Trooper_Frost       { model = "MET_Custom_Helmet"; camo = "Frost"; };
